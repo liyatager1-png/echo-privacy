@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echo Rings</title>
+<script>
+var m = location.pathname.match(/^\/u\/([A-Za-z0-9_.-]{1,40})\/?$/);
+location.replace(m ? '/add.html?u=' + encodeURIComponent(m[1]) : '/');
+</script>
+</head><body style="background:#1E1F21"></body></html>
